@@ -1,0 +1,1 @@
+This is the homepage of the OpenFisca-UK Wiki - this project is to build a country package for OpenFisca that models the UK tax and benefits system. It's in early stages at the moment, but there are a number of taxes and benefits which have been implemented.
