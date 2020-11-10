@@ -1,28 +1,19 @@
-Currently, we have:
+## Tax-Benefit System Coverage
 
-Implemented and tested (though more tests are always beneficial):
+Currently, we have implemented:
+
 - Taxes
   - Income Tax (incl. Personal Allowance and Child Benefit High Income Tax Charge)
   - National Insurance
+  - Capital Gains Tax
 - Benefits
   - Working Tax Credit
   - Child Tax Credit
   - Child Benefit
-
-Implemented, but not yet tested:
-- Taxes
-  - Capital Gains Tax
-- Benefits
   - Income Support
-  - Job Seekers' Allowance (contribution-based)
-  - Job Seeker's Allowance (income-based)
+  - Job Seeker's Allowance (contribution-based and income-based)
   - Pension Credit
   - Housing Benefit
   - Universal Credit
-
-Not implemented, but provided input variables for:
-- Taxes
-  - (None)
-- Benefits
-  - State Pension
-  - Employment Support Allowance
+  - State Pension (reported amount due to unimputable NI requirements)
+  - Employment Support Allowance (reported)
