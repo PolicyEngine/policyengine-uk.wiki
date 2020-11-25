@@ -3,9 +3,19 @@
 Currently, we have implemented:
 
 - Taxes
-  - Income Tax (incl. Personal Allowance and Child Benefit High Income Tax Charge)
+  - Income Tax
+    - Personal Allowance
+    - Marginal taxes
+    - Marriage Allowance
+    - Personal Savings Allowance
+    - Savings Starter Allowance
+    - Rental and Trading Allowances
+    - Dividend Tax
+    - Child Benefit High Income Tax Charge
   - National Insurance
-  - Capital Gains Tax
+    - Class 1
+    - Class 2
+    - Class 4
 - Benefits
   - Working Tax Credit
   - Child Tax Credit
@@ -13,7 +23,7 @@ Currently, we have implemented:
   - Income Support
   - Job Seeker's Allowance (contribution-based and income-based)
   - Pension Credit
-  - Housing Benefit
+  - Housing Benefit (including LHA)
   - Universal Credit
   - State Pension (reported amount due to unimputable NI requirements)
-  - Employment Support Allowance (reported)
+  - Employment Support Allowance (income-based)
