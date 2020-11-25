@@ -10,7 +10,9 @@ The model repository contains three main types of code:
 Formulas are organised in the following structure:
  - (applicable entity - person/benunit/household)
    - ```benefits```
-     - ```computed.py``` - variables which are calculated according to policy rules
-     - ```reported.py``` - variables which hold reported amounts of benefits
-   - ```income.py``` - variables which hold reported or calculated non-benefit income sources
+     - ```benefit_x.py``` - one file per major benefit, e.g. ```housing_benefit```
+   - ```taxes```
+     - ```tax_x.py``` - one file per major tax, e.g. ```income_tax```
+   - ```income.py``` - variables which hold reported or calculated non-benefit income sources, e.g. ```rental_income```
+   - ```expense.py``` - variables which hold reported or calculated expenses, e.g. ```childcare```
    - ```attributes.py``` - non-financial variables of the entity, e.g. ```is_male``` for ```person``` or ```is_couple``` for ```benunit```
